@@ -1,10 +1,10 @@
-🧠 AI_JobHandoff_Agent
+🧠 ApplyGen
 
 An intelligent multi-agent workflow that autonomously writes, reviews, and sends professional job application emails using Gemini 2.5 and SendGrid API.
 
 🚀 Overview
 
-AI_JobHandoff_Agent is an automated system designed to streamline the process of crafting and dispatching job application emails.
+ApplyGen is an automated system designed to streamline the process of crafting and dispatching job application emails.
 It uses a two-agent collaboration model:
 
 Job Applicant Agent — Composes formal, polished job or internship emails.
